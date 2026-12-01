@@ -21,5 +21,12 @@ module.exports = (sequelize, DataTypes) => {
             type: DataTypes.STRING,
             allowNull: true
         },
-    })
+        penulis_id: {
+            type: DataTypes.INTEGER,
+            allowNull: false
+        }
+    }, {
+        tableName: "komik",
+        timestamps: true
+    });
 }
